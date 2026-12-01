@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f2eb">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="description" content="Explore illustrative real-estate guides and local-only calculators from Terra One Realty.">
+    <title>Insights & Calculators — Terra One Realty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="Terra One Realty home">TERRA <span>ONE</span><small>REALTY</small></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="properties.html">Properties</a><a class="active" href="insights.html">Insights</a><a href="index.html#areas">Our areas</a><a href="contact.html">Contact</a>
+      </nav>
+    </header>
+    <main>
+      <section class="listing-intro">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A little more clarity</p>
+        <h1>Know the numbers.<br><em>Choose with care.</em></h1>
+        <p>Plain-language property basics and illustrative calculators to help you ask better questions.</p>
+      </section>
+      <section class="insights-intro section-wrap">
+        <article><p class="eyebrow">01 / Carpet area</p><h2>Measure the space<br><em>that’s yours.</em></h2><p>Carpet area is the usable floor area within a home’s internal walls. Always compare the definition and figures in official documents; built-up and saleable areas are not the same measure.</p></article>
+        <article><p class="eyebrow">02 / Location & value</p><h2>Value is local.<br><em>And specific.</em></h2><p>Access, building condition, amenities, floor, title and recent comparable transactions can all matter. There is no single rate here: use a verified local rate when exploring the illustrative calculator below.</p></article>
+      </section>
+      <section class="calculator-section section-wrap">
+        <div class="calculator-heading"><p class="eyebrow">A useful starting point</p><h2>Carpet area <em>estimator</em></h2><p>Illustration only; confirm actual measurements and area definitions in your property documents.</p></div>
+        <div class="calculator-card">
+          <label for="built-up-area">Built-up area (sq. ft.)</label><input id="built-up-area" type="number" min="1" step="1" value="1000">
+          <label for="loading-percent">Illustrative loading over carpet area (%)</label><input id="loading-percent" type="number" min="0" max="200" step="0.1" value="25">
+          <p class="calc-explainer">Estimated carpet area = built-up area ÷ (1 + loading percentage).</p>
+          <output id="carpet-result" class="calc-result" aria-live="polite">800 sq. ft.</output>
+        </div>
+      </section>
+      <section class="calculator-section section-wrap">
+        <div class="calculator-heading"><p class="eyebrow">Neighbourhood matters</p><h2>Location & <em>value explorer</em></h2><p>Use your own assumed rate per square foot; this demo contains no local pricing data and is not a valuation.</p></div>
+        <div class="calculator-card">
+          <label for="market-area">Neighbourhood</label><select id="market-area"><option>Naigaon</option><option>Vasai</option><option>Nalasopara</option><option>Virar</option></select>
+          <label for="market-area-size">Carpet area (sq. ft.)</label><input id="market-area-size" type="number" min="1" step="1" value="700">
+          <label for="market-rate">Your illustrative rate (₹ per sq. ft.)</label><input id="market-rate" type="number" min="0" step="100" value="10000">
+          <p class="calc-explainer">Illustrative value = carpet area × your assumed rate. The selected area is a label only.</p>
+          <output id="market-result" class="calc-result" aria-live="polite">₹70,00,000</output>
+        </div>
+      </section>
+      <section class="calculator-section section-wrap">
+        <div class="calculator-heading"><p class="eyebrow">Plan within your means</p><h2>Home loan <em>affordability</em></h2><p>An estimate based on the inputs you provide, not a loan offer or approval. Lenders assess eligibility independently.</p></div>
+        <div class="calculator-card calculator-grid">
+          <div><label for="monthly-income">Monthly take-home income (₹)</label><input id="monthly-income" type="number" min="0" step="1000" value="100000"></div>
+          <div><label for="existing-emi">Existing monthly debt payments (₹)</label><input id="existing-emi" type="number" min="0" step="1000" value="10000"></div>
+          <div><label for="affordability-percent">Illustrative income share for all EMIs (%)</label><input id="affordability-percent" type="number" min="1" max="100" step="1" value="40"></div>
+          <div><label for="affordability-rate">Annual interest rate (%)</label><input id="affordability-rate" type="number" min="0" step="0.1" value="8.5"></div>
+          <div><label for="affordability-tenure">Loan tenure (years)</label><input id="affordability-tenure" type="number" min="1" max="40" step="1" value="20"></div>
+          <div class="calc-readout"><span>Estimated EMI capacity</span><output id="affordable-emi" aria-live="polite">₹30,000 / month</output></div>
+          <div class="calc-readout calc-readout-wide"><span>Illustrative maximum loan principal</span><output id="affordable-principal" aria-live="polite">₹34,56,925</output></div>
+          <p class="calc-explainer calc-readout-wide">The estimate uses the entered income share after subtracting existing EMI and the standard reducing-balance EMI relationship. Fees, lender criteria and other costs are excluded.</p>
+        </div>
+      </section>
+      <section class="calculator-section section-wrap">
+        <div class="calculator-heading"><p class="eyebrow">Understand monthly payments</p><h2>Home loan <em>EMI calculator</em></h2><p>Monthly instalment estimate using a standard fixed-rate reducing-balance formula.</p></div>
+        <div class="calculator-card calculator-grid">
+          <div><label for="loan-principal">Loan principal (₹)</label><input id="loan-principal" type="number" min="0" step="10000" value="5000000"></div>
+          <div><label for="loan-rate">Annual interest rate (%)</label><input id="loan-rate" type="number" min="0" step="0.1" value="8.5"></div>
+          <div><label for="loan-tenure">Loan tenure (years)</label><input id="loan-tenure" type="number" min="1" max="40" step="1" value="20"></div>
+          <div class="calc-readout"><span>Estimated monthly EMI</span><output id="emi-result" aria-live="polite">₹43,391 / month</output></div>
+          <p class="calc-explainer calc-readout-wide">EMI = P × r × (1 + r)<sup>n</sup> ÷ ((1 + r)<sup>n</sup> − 1), where P is principal, r is monthly interest rate, and n is the total number of monthly instalments. At 0% interest, EMI = P ÷ n.</p>
+        </div>
+      </section>
+      <aside class="insight-disclaimer section-wrap"><p>These tools are educational illustrations only. Results stay in your browser and are not submitted. They are not financial, legal, tax or property valuation advice. Verify all numbers with qualified professionals.</p></aside>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-top"><a class="wordmark wordmark-light" href="index.html">TERRA <span>ONE</span><small>REALTY</small></a><p>One Vision, Infinite Possibilities</p><a class="footer-instagram" href="https://www.instagram.com/terra_1_realty/" target="_blank" rel="noreferrer">Instagram ↗</a></div>
+      <div class="footer-bottom"><span>Buy <i>|</i> Sell <i>|</i> Invest</span><span>Naigaon <i>·</i> Vasai <i>·</i> Nalasopara <i>·</i> Virar</span><a href="tel:+918737973793">Call Terra One</a><a href="https://wa.me/918737973793" target="_blank" rel="noreferrer">WhatsApp</a><span>© <span data-year></span> Terra One Realty</span></div>
+      <p class="footer-disclaimer">Concept demo, not the official website</p>
+    </footer>
+  </body>
+</html>

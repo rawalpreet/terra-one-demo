@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f2eb">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="description" content="Explore four illustrative Terra One Realty sample listings across Naigaon, Vasai, Nalasopara and Virar.">
+    <title>Properties — Terra One Realty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="Terra One Realty home">TERRA <span>ONE</span><small>REALTY</small></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a class="active" href="properties.html">Properties</a><a href="insights.html">Insights</a><a href="index.html#areas">Our areas</a><a href="contact.html">Contact</a>
+      </nav>
+    </header>
+    <main class="listing-main">
+      <section class="listing-intro">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Find your somewhere</p>
+        <h1>A place that<br><em>feels like yours.</em></h1>
+        <p>Four illustrative sample listings across the neighbourhoods we know. Every listing is a concept only; price on request.</p>
+      </section>
+      <section class="listing-results section-wrap">
+        <div class="listing-toolbar">
+          <p><span id="property-count">4</span> sample listings</p>
+          <div class="filters">
+            <label class="sr-only" for="area-filter">Filter by neighbourhood</label>
+            <select id="area-filter"><option value="all">All neighbourhoods</option><option>Naigaon</option><option>Vasai</option><option>Nalasopara</option><option>Virar</option></select>
+            <label class="sr-only" for="type-filter">Filter by home type</label>
+            <select id="type-filter"><option value="all">All home types</option><option value="1 BHK">1 BHK</option><option value="2 BHK">2 BHK</option><option value="3 BHK">3 BHK</option></select>
+          </div>
+        </div>
+        <div class="property-grid listing-grid" id="property-list">
+          <article class="property-card" data-area="Naigaon" data-type="1 BHK"><a class="property-photo property-photo-one image-link" href="property-detail.html?id=sample-1" aria-label="View Sample Listing in Naigaon"><span class="image-note">Representative image</span></a><div class="property-meta"><span>Sample Listing</span><span>Naigaon</span></div><h2>Sample Listing</h2><p>1 BHK apartment <span>·</span> Naigaon</p><div class="property-bottom"><strong>Price on Request</strong><a href="property-detail.html?id=sample-1" aria-label="View Sample Listing in Naigaon">↗</a></div></article>
+          <article class="property-card" data-area="Vasai" data-type="2 BHK"><a class="property-photo property-photo-two image-link" href="property-detail.html?id=sample-2" aria-label="View Sample Listing in Vasai"><span class="image-note">Representative image</span></a><div class="property-meta"><span>Sample Listing</span><span>Vasai</span></div><h2>Sample Listing</h2><p>2 BHK apartment <span>·</span> Vasai</p><div class="property-bottom"><strong>Price on Request</strong><a href="property-detail.html?id=sample-2" aria-label="View Sample Listing in Vasai">↗</a></div></article>
+          <article class="property-card" data-area="Nalasopara" data-type="1 BHK"><a class="property-photo property-photo-three image-link" href="property-detail.html?id=sample-3" aria-label="View Sample Listing in Nalasopara"><span class="image-note">Representative image</span></a><div class="property-meta"><span>Sample Listing</span><span>Nalasopara</span></div><h2>Sample Listing</h2><p>1 BHK apartment <span>·</span> Nalasopara</p><div class="property-bottom"><strong>Price on Request</strong><a href="property-detail.html?id=sample-3" aria-label="View Sample Listing in Nalasopara">↗</a></div></article>
+          <article class="property-card" data-area="Virar" data-type="2 BHK"><a class="property-photo property-photo-four image-link" href="property-detail.html?id=sample-4" aria-label="View Sample Listing in Virar"><span class="image-note">Representative image</span></a><div class="property-meta"><span>Sample Listing</span><span>Virar</span></div><h2>Sample Listing</h2><p>2 BHK apartment <span>·</span> Virar</p><div class="property-bottom"><strong>Price on Request</strong><a href="property-detail.html?id=sample-4" aria-label="View Sample Listing in Virar">↗</a></div></article>
+        </div>
+        <p class="empty-state" id="empty-state" hidden>No sample listings match those filters. Try another neighbourhood or home type.</p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-top"><a class="wordmark wordmark-light" href="index.html">TERRA <span>ONE</span><small>REALTY</small></a><p>One Vision, Infinite Possibilities</p><a class="footer-instagram" href="https://www.instagram.com/terra_1_realty/" target="_blank" rel="noreferrer">Instagram ↗</a></div>
+      <div class="footer-bottom"><span>Buy <i>|</i> Sell <i>|</i> Invest</span><span>Naigaon <i>·</i> Vasai <i>·</i> Nalasopara <i>·</i> Virar</span><a href="tel:+918737973793">Call Terra One</a><a href="https://wa.me/918737973793" target="_blank" rel="noreferrer">WhatsApp</a><span>© <span data-year></span> Terra One Realty</span></div>
+      <p class="footer-disclaimer">Concept demo, not the official website</p>
+    </footer>
+  </body>
+</html>
